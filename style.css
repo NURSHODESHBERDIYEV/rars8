@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav {
+    background: #000000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.logo img {
+    width: 50px;
+    margin-left: 30px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+
+}
+
+li {
+    padding: 20px;
+}
+
+
+span {
+    font-size: 20px;
+
+}
+
+
+
+
+
+
+.lol {
+    background-color: #F1A900;
+    color: #1f1f1f;
+    margin-right: 30px;
+    text-align: center;
+    height: 70px;
+
+}
+
+.nav1 {
+    background-color: #222222;
+    color: white;
+    height: 44px;
+    opacity: 1px;
+
+}
+
+.menu1 {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-size: 16px;
+    margin-left: 460px;
+
+}
+
+a {
+    color: white;
+}
+
+.div img {
+    width: 1520px;
+    height: 797px;
+    opacity: 1px;
+    top: 126px;
+    background-image: url(images/rasm1.png);
+
+}
+
+.div {
+    position: relative;
+    font-size: 40px;
+
+
+}
+
+.div img {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.buttons {
+    position: absolute;
+    top: 370px;
+    left: 550px;
+    display: flex;
+    gap: 70px;
+}
+
+.pc {
+    background: orange;
+    padding: 10px 20px;
+    width: 235px;
+    text-align: center;
+}
+
+.console {
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    width: 235px;
+}
+
+.erangel {
+    position: absolute;
+    top: 600px;
+    left: 263px;
+    font-size: 64px;
+    background-color: #F1A90054;
+    width: 1100px;
+    height: 202px;
+    border-radius: 10px;
+    color: #ffffff;
+    padding: 70px;
+
+}
+
+
+
+footer {
+    background-color: black;
+}
+
+.menu li img :nth-child(1) {
+    padding: 100px;
+
+}
